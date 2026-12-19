@@ -82,6 +82,8 @@ export interface PlaybackStatus {
   accentColor?: string | null;
   deviceModel?: string | null;
   playerVersion?: string | null;
+  batteryPercent?: number | null;
+  batteryCharging?: boolean;
   settingsRevision?: number | null;
   settingsEpoch?: number | null;
   collectionJob?: CollectionJob | null;

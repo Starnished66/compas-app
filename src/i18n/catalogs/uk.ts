@@ -573,6 +573,8 @@ export const uk: Record<string, TranslationValue> = {
   "Player accent color": "Колір акценту Програвача",
   "Device information": "Інформація про пристрій",
   "Player model": "Модель програвача",
+  "Battery: {percent}%": "Батарея: {percent}%",
+  "Battery: {percent}% (charging)": "Батарея: {percent}% (заряджається)",
   "Player version": "Версія плеєра",
   "Player {playerVersion} · Firmware {firmwareVersion} · App {appVersion}": "Програвач {playerVersion} · Прошивка {firmwareVersion} · Додаток {appVersion}",
   "Player {playerVersion} · Compás Remote {appVersion}": "Плеєр {playerVersion} · Compás Remote {appVersion}",

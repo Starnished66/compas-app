@@ -134,6 +134,9 @@ export interface RemoteUiState {
   playerAccentColor?: string | null;
   deviceModel?: string | null;
   playerVersion?: string | null;
+  /** Player battery from the status poll; null when the player does not report it. */
+  batteryPercent?: number | null;
+  batteryCharging?: boolean;
   /** Change counter and boot id of the player's settings, from the status poll (settings_v1). */
   settingsRevision?: number | null;
   settingsEpoch?: number | null;

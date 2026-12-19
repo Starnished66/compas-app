@@ -190,8 +190,11 @@ const publishPlayerDetails = (deps: PollingCommandsContext, status: PlaybackStat
     const playerAccentColor = featureSetRef.current.has('player_accent') ? status.accentColor ?? null : null;
     const deviceModel = featureSetRef.current.has('device_info') ? status.deviceModel ?? null : null;
     const playerVersion = featureSetRef.current.has('device_info') ? status.playerVersion ?? null : null;
-    if (prev.playerAccentColor === playerAccentColor && prev.deviceModel === deviceModel && prev.playerVersion === playerVersion) return prev;
-    return { ...prev, playerAccentColor, deviceModel, playerVersion };
+    const batteryPercent = status.batteryPercent ?? null;
+    const batteryCharging = batteryPercent !== null && status.batteryCharging === true;
+    if (prev.playerAccentColor === playerAccentColor && prev.deviceModel === deviceModel && prev.playerVersion === playerVersion
+      && (prev.batteryPercent ?? null) === batteryPercent && (prev.batteryCharging ?? false) === batteryCharging) return prev;
+    return { ...prev, playerAccentColor, deviceModel, playerVersion, batteryPercent, batteryCharging };
   });
   setState((prev) => {
     const settingsRevision = featureSetRef.current.has('settings_v1') ? status.settingsRevision ?? null : null;
@@ -282,6 +285,8 @@ const invalidateLostSession = (deps: PollingCommandsContext) => {
   stopSearchReads(false);
   currentRatingEdit.cancel();
   setState((prev) => prev.pendingCurrentRating ? { ...prev, pendingCurrentRating: undefined } : prev);
+  // The last battery reading would otherwise outlive the link it came from.
+  setState((prev) => prev.batteryPercent == null && !prev.batteryCharging ? prev : { ...prev, batteryPercent: null, batteryCharging: false });
   apiRef.current = null;
   bulkSelectionsRef.current.clear();
   connectedPlayerKeyRef.current = null;

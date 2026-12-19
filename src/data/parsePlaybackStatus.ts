@@ -26,6 +26,8 @@ export function parsePlaybackStatus(json: any): PlaybackStatus {
       : null,
     deviceModel: typeof json.device_model === 'string' && json.device_model.trim() ? json.device_model.trim() : null,
     playerVersion: typeof json.player_version === 'string' && json.player_version.trim() ? json.player_version.trim() : null,
+    batteryPercent: Number.isInteger(json.battery_percent) && json.battery_percent >= 0 && json.battery_percent <= 100 ? json.battery_percent : null,
+    batteryCharging: json.battery_charging === true,
     settingsRevision: Number.isSafeInteger(json.settingsRevision) ? json.settingsRevision : null,
     settingsEpoch: Number.isSafeInteger(json.settingsEpoch) ? json.settingsEpoch : null,
     collectionJob: json.collection_job && Number.isSafeInteger(json.collection_job.id) &&

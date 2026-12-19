@@ -304,6 +304,7 @@ Object.assign(fr, {
   'Player': 'Lecteur', 'Matches the accent color set on the player.': 'Reprend la couleur d’accentuation définie sur le lecteur.',
   'Player accent color': 'Couleur d’accentuation du lecteur', 'Device information': 'Informations sur l’appareil',
   'Player model': 'Modèle du lecteur', 'Player version': 'Version du lecteur',
+  'Battery: {percent}%': 'Batterie : {percent}%', 'Battery: {percent}% (charging)': 'Batterie : {percent}% (en charge)',
   'Player {playerVersion} · Firmware {firmwareVersion} · App {appVersion}': 'Lecteur {playerVersion} · Micrologiciel {firmwareVersion} · App {appVersion}',
   'Player {playerVersion} · Compás Remote {appVersion}': 'Lecteur {playerVersion} · Compás Remote {appVersion}',
   'Reported by the connected player: {version}': 'Version indiquée par le lecteur connecté : {version}',

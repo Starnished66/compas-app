@@ -545,6 +545,8 @@ export const nl: Record<string, TranslationValue> = {
   "Player accent color": "Accentkleur van de speler",
   "Device information": "Apparaatinformatie",
   "Player model": "Spelersmodel",
+  "Battery: {percent}%": "Batterij: {percent}%",
+  "Battery: {percent}% (charging)": "Batterij: {percent}% (laadt op)",
   "Player version": "Spelerversie",
   "Player {playerVersion} · Firmware {firmwareVersion} · App {appVersion}": "Speler {playerVersion} · Firmware {firmwareVersion} · App {appVersion}",
   "Player {playerVersion} · Compás Remote {appVersion}": "Speler {playerVersion} · Compás-afstandsbediening {appVersion}",

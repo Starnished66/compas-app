@@ -68,6 +68,8 @@ const publishDisconnected = (setState: SessionState['setState']) => {
     playerAccentColor: null,
     deviceModel: null,
     playerVersion: null,
+    batteryPercent: null,
+    batteryCharging: false,
     currentRating: 0,
     pendingCurrentRating: undefined,
     ...EMPTY_QUEUE_STATE,

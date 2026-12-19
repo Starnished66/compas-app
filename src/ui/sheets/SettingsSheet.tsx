@@ -342,6 +342,7 @@ function renderSettingsDeviceInfo(state: RemoteUiState, t: Translate) {
       <View style={styles.deviceInfo}>
         <AppText variant="eyebrow" tone="inkMuted">{t('Device information')}</AppText>
         {state.deviceModel ? <AppText variant="caption" tone="inkMuted">{t('Player model')}: {state.deviceModel}</AppText> : null}
+        {state.batteryPercent != null ? <AppText variant="caption" tone="inkMuted">{state.batteryCharging ? t('Battery: {percent}% (charging)', { percent: state.batteryPercent }) : t('Battery: {percent}%', { percent: state.batteryPercent })}</AppText> : null}
         {state.playerVersion ? <AppText variant="caption" tone="inkMuted">{t('Player version')}: {state.playerVersion}</AppText> : null}
         {state.playerVersion ? <AppText variant="caption" tone="inkMuted">{t('This is the running player software version; firmware is updated separately.')}</AppText> : null}
       </View>

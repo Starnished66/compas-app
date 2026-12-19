@@ -559,6 +559,8 @@ export const pt_BR: Record<string, TranslationValue> = {
   "Player accent color": "Cor de destaque do Reprodutor",
   "Device information": "Informações do dispositivo",
   "Player model": "Modelo do player",
+  "Battery: {percent}%": "Bateria: {percent}%",
+  "Battery: {percent}% (charging)": "Bateria: {percent}% (carregando)",
   "Player version": "Versão do player",
   "Player {playerVersion} · Firmware {firmwareVersion} · App {appVersion}": "Reprodutor {playerVersion} · Firmware {firmwareVersion} · Aplicativo {appVersion}",
   "Player {playerVersion} · Compás Remote {appVersion}": "Reprodutor {playerVersion} · Compás Remoto {appVersion}",

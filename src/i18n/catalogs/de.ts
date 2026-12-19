@@ -305,6 +305,7 @@ Object.assign(de, {
   'Player': 'Player', 'Matches the accent color set on the player.': 'Verwendet die auf dem Player eingestellte Akzentfarbe.',
   'Player accent color': 'Akzentfarbe des Players', 'Device information': 'Geräteinformationen',
   'Player model': 'Player-Modell', 'Player version': 'Player-Version',
+  'Battery: {percent}%': 'Akku: {percent}%', 'Battery: {percent}% (charging)': 'Akku: {percent}% (lädt)',
   'Player {playerVersion} · Firmware {firmwareVersion} · App {appVersion}': 'Player {playerVersion} · Firmware {firmwareVersion} · App {appVersion}',
   'Player {playerVersion} · Compás Remote {appVersion}': 'Player {playerVersion} · Compás Remote {appVersion}',
   'Reported by the connected player: {version}': 'Vom verbundenen Player gemeldete Version: {version}',

@@ -531,6 +531,8 @@ export const ja: Record<string, TranslationValue> = {
   "Player accent color": "プレーヤーのアクセントカラー",
   "Device information": "デバイス情報",
   "Player model": "プレーヤーのモデル",
+  "Battery: {percent}%": "バッテリー: {percent}%",
+  "Battery: {percent}% (charging)": "バッテリー: {percent}%(充電中)",
   "Player version": "プレーヤーのバージョン",
   "Player {playerVersion} · Firmware {firmwareVersion} · App {appVersion}": "プレーヤー {playerVersion} · ファームウェア {firmwareVersion} · アプリ {appVersion}",
   "Player {playerVersion} · Compás Remote {appVersion}": "プレーヤー {playerVersion} · Compás リモート {appVersion}",

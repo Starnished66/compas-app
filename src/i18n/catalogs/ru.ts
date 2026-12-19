@@ -310,6 +310,7 @@ Object.assign(ru, {
   'Player': 'Плеер', 'Matches the accent color set on the player.': 'Использует цвет акцента, заданный на плеере.',
   'Player accent color': 'Цвет акцента плеера', 'Device information': 'Сведения об устройстве',
   'Player model': 'Модель плеера', 'Player version': 'Версия плеера',
+  'Battery: {percent}%': 'Батарея: {percent}%', 'Battery: {percent}% (charging)': 'Батарея: {percent}% (заряжается)',
   'Player {playerVersion} · Firmware {firmwareVersion} · App {appVersion}': 'Плеер {playerVersion} · Прошивка {firmwareVersion} · Приложение {appVersion}',
   'Player {playerVersion} · Compás Remote {appVersion}': 'Плеер {playerVersion} · Compás Remote {appVersion}',
   'Reported by the connected player: {version}': 'Версия, сообщённая подключённым плеером: {version}',

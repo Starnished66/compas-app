@@ -545,6 +545,8 @@ export const fi: Record<string, TranslationValue> = {
   "Player accent color": "Soittimen korostusväri",
   "Device information": "Laitteen tiedot",
   "Player model": "Soittimen malli",
+  "Battery: {percent}%": "Akku: {percent}%",
+  "Battery: {percent}% (charging)": "Akku: {percent}% (latautuu)",
   "Player version": "Playerin versio",
   "Player {playerVersion} · Firmware {firmwareVersion} · App {appVersion}": "Soitin {playerVersion} · Laiteohjelmisto {firmwareVersion} · Sovellus {appVersion}",
   "Player {playerVersion} · Compás Remote {appVersion}": "Soitin {playerVersion} · Compas-kaukosäädin {appVersion}",

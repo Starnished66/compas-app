@@ -531,6 +531,8 @@ export const vi: Record<string, TranslationValue> = {
   "Player accent color": "Màu nhấn của máy nghe nhạc",
   "Device information": "Thông tin thiết bị",
   "Player model": "Mẫu máy nghe nhạc",
+  "Battery: {percent}%": "Pin: {percent}%",
+  "Battery: {percent}% (charging)": "Pin: {percent}% (đang sạc)",
   "Player version": "Phiên bản máy nghe nhạc",
   "Player {playerVersion} · Firmware {firmwareVersion} · App {appVersion}": "Trình phát {playerVersion} · Firmware {firmwareVersion} · Ứng dụng {appVersion}",
   "Player {playerVersion} · Compás Remote {appVersion}": "Máy nghe nhạc {playerVersion} · Compás Remote {appVersion}",

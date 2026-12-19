@@ -99,6 +99,8 @@ const publishConnection = (deps: ConnectionSetupDependencies, status: PlaybackSt
     playerAccentColor: features.includes('player_accent') ? status.accentColor ?? null : null,
     deviceModel: features.includes('device_info') ? status.deviceModel ?? null : null,
     playerVersion: features.includes('device_info') ? status.playerVersion ?? null : null,
+    batteryPercent: status.batteryPercent ?? null,
+    batteryCharging: status.batteryPercent != null && status.batteryCharging === true,
     currentTrack: track,
   }));
 };

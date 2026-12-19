@@ -329,6 +329,7 @@ Object.assign(es, {
   'Player': 'Reproductor', 'Matches the accent color set on the player.': 'Usa el color de énfasis configurado en el reproductor.',
   'Player accent color': 'Color de énfasis del reproductor', 'Device information': 'Información del dispositivo',
   'Player model': 'Modelo del reproductor', 'Player version': 'Versión del reproductor',
+  'Battery: {percent}%': 'Batería: {percent}%', 'Battery: {percent}% (charging)': 'Batería: {percent}% (cargando)',
   'Player {playerVersion} · Firmware {firmwareVersion} · App {appVersion}': 'Reproductor {playerVersion} · Firmware {firmwareVersion} · App {appVersion}',
   'Player {playerVersion} · Compás Remote {appVersion}': 'Reproductor {playerVersion} · Compás Remote {appVersion}',
   'Reported by the connected player: {version}': 'Versión indicada por el reproductor conectado: {version}',

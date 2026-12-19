@@ -531,6 +531,8 @@ export const zh_CN: Record<string, TranslationValue> = {
   "Player accent color": "播放器强调色",
   "Device information": "设备信息",
   "Player model": "播放器型号",
+  "Battery: {percent}%": "电池:{percent}%",
+  "Battery: {percent}% (charging)": "电池:{percent}%(充电中)",
   "Player version": "播放器版本",
   "Player {playerVersion} · Firmware {firmwareVersion} · App {appVersion}": "播放器 {playerVersion} · 固件 {firmwareVersion} · 应用程序 {appVersion}",
   "Player {playerVersion} · Compás Remote {appVersion}": "播放器 {playerVersion} · Compás 遥控器 {appVersion}",
